@@ -49,3 +49,8 @@ You can convert the raw UFATrack file into standardized **Event data** and **Tra
 ### Repository
 
 OpenSTARLab PreProcessing (GitHub): [here](https://github.com/open-starlab/PreProcessing)
+
+## SpaceEval workflow
+
+See the [workflow guide](reproducibility/spaceeval_2026/README.md) for UFATrack
+preprocessing and wUPPCF computation with the public SpaceEval package.
